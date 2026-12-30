@@ -1,0 +1,5 @@
+outs:
+- md5: 58aa7fe3ebd459154891233b4feaf6fe
+  size: 82181
+  hash: md5
+  path: tickets.csv
